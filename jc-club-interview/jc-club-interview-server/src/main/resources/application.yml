@@ -1,0 +1,53 @@
+server:
+  port: 3015
+spring:
+  # 1. 这里的 mvc 必须放在 spring 下面，和其他模块对齐
+  mvc:
+    async:
+      request-timeout: 600000
+
+  datasource:
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/jc-club?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf8&useSSL=false
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      initial-size: 20
+      min-idle: 20
+      # connectionProperties: config.decrypt=true;config.decrypt.key=${publicKey};
+      max-active: 100
+      max-wait: 60000
+      stat-view-servlet:
+        enabled: true
+        url-pattern: /druid/*
+        login-username: admin
+        login-password: 123456
+      filter:
+        stat:
+          enabled: true
+          slow-sql-millis: 2000
+          log-slow-sql: true
+        wall:
+          enabled: true
+        # 记得把这里也清理干净，防止解密报错
+        # config:
+        #   enabled: true
+  redis:
+    database: 1
+    host: 127.0.0.1
+    port: 6379
+    password: # 本地没密码留空
+    timeout: 2s
+    lettuce:
+      pool:
+        max-active: 200
+        max-wait: -1ms
+        max-idle: 10
+        min-idle: 0
+
+# 2. publicKey 放在最外面，不要让 mvc 缩进在它下面
+publicKey: MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBAMJzo9TiSuOGAMR2Zma25lWdtR1oxq6RcZYnWE9vcYLNKxUOkBlvSfMrbS25KtlJi+hIzikfCoyTDB0VI5gB3Q8CAwEAAQ==
+
+logging:
+  config: classpath:log4j2-spring.xml

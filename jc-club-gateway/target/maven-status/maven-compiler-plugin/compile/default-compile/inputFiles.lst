@@ -1,0 +1,11 @@
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\auth\SaTokenConfigure.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\auth\StpInterfaceImpl.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\entity\AuthPermission.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\entity\AuthRole.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\entity\Result.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\enums\ResultCodeEnum.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\exception\GatewayExceptionHandler.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\filter\LoginFilter.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\GatewayApplication.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\redis\RedisConfig.java
+C:\Users\25518\jc-club\jc-club-gateway\src\main\java\com\jingdianjichi\club\gateway\redis\RedisUtil.java

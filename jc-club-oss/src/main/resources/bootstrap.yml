@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: jc-club-oss
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      config:
+        server-addr: 127.0.0.1:8848
+        prefix: ${spring.application.name}
+        group: DEFAULT_GROUP
+        namespace:
+        file-extension: yaml
+      discovery:
+        enabled: true
+        server-addr: 127.0.0.1:8848
+
+# ----- 请将以下内容追加到文件末尾 -----
+storage:
+  service:
+    type: minio
+
+# 确保你的 minio 配置也是指向本地的 (这一步你之前可能改过，再检查一遍)
+minio:
+  url: http://127.0.0.1:9000
+  accessKey: minioadmin
+  secretKey: minioadmin
+  bucketName: jc-club
